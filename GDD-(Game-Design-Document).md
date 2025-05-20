@@ -49,24 +49,37 @@
 ### 4.1 Osnovne mehanike igre 
 <br> Igra stavlja naglasak na interakciju, naraciju i istraživanje. Mehanike koje to omogućuju su mehanike poput interakcija s NPC-ima, questovi i zagonetke, prikupljanje stvari po mapi, mini igre,...
 ### 4.2 Progresija igre
-<br> Kroz igru se napreduje kroz nivoe. Svaki nivo ima svoju priču, zagonetke i questove koja nadopunjuje cjelokupnu priču. Priča je podijeljena kroz 4 nivoa.
+<br> Igra nema klasične razine koje igrač prelazi. Igra je koncipirana na jednoj razini u kojoj se nalaze razni NPC karakteri te svaki od njih nudi određeni quest ili izazov u stilu CozyRPGa. Cilj nije završiti igru, već je cilj pružiti igraču jedinstveno iskustvo igranja tijekom kojega će moći zaboraviti na probleme i jednostavno se uživiti u karakter šegrta Huge.
 ### 4.3 Izazovi i nagrade 
-<br> Fokus igre je na istraživanju, priči i interakciji s likovima pa su upravo iz tog razloga izazovi i nagrade drugačije. Izazovi su osmišljeni da igrač mora pažljivo istraživati, razmišljati i povezivati priče s likovima kako bi ostvario određeni cilj. Umjesto materijalnih nagrada, igral zauzvrat dobiva priče, emocije i nove mogućnosti poput proširenja priče...
+<br> Fokus igre je na istraživanju, priči i interakciji s likovima pa su upravo iz tog razloga izazovi i nagrade drugačije. Izazovi su osmišljeni da igrač mora pažljivo istraživati, razmišljati i povezivati priče s likovima kako bi ostvario određeni cilj. Umjesto materijalnih nagrada, igrač zauzvrat dobiva priče, emocije i nove mogućnosti poput novih questova, izazova...
 ### 4.4 Sučelje i korisničko iskustvo (UI/UX) 
-<br> Sučelje podržava cozy, minimalistički i intuitivan doživljaj. Cilj je izbjegnuti pretrpani izgled HUD elemenata koji bi ometali atmosferu igre. Informacije se na HUD-u pojavljuju kada su potrebne, čime se dobiva na imerzivnosti. **Interakcijski simboli** se pojavljuju kada je igrač blizu objekta ili NPC-a s kojim može komunicirati. Pristup inventaru i predmetima realiziran je na diskretan način pritiskom određene tipke. **Glavni izbornik**(Pause menu) uključuje opcije za nastavak igre, za gašenje igre, spremanje, dio namijenjem za opisu levela, dio za help,... **Kretanje i interakcija** ostvareni su pomoću standardnih tipki (WASD-kretanje, E-interakcija, TAB-inventar).
+<br> Sučelje podržava cozy, minimalistički i intuitivan doživljaj. Cilj je izbjegnuti pretrpani izgled HUD elemenata koji bi ometali atmosferu igre. Informacije se na HUD-u pojavljuju kada su potrebne, čime se dobiva na imerzivnosti. **Interakcijski simboli** se pojavljuju kada je igrač blizu objekta ili NPC-a s kojim može komunicirati. Pristup inventaru i predmetima realiziran je na diskretan način pritiskom tipki na tipkovnici. **Glavni izbornik**(Pause menu) uključuje opcije za nastavak igre, za gašenje igre,, dio namijenjem za opisu levela, dio za help,... **Kretanje i interakcija** ostvareni su pomoću standardnih tipki (WASD-kretanje, E-interakcija, TAB-inventar).
 
 ## 5. Priča i okružje
 ### 5.1 Narativ 
-<br> Šegrt Hugo pronalazi pismo u kojem se spominje izgubljeni Zlatni šav (drevna tehnika krojenja koja uz to što popravlja tkanine popravlja i srca onih koji tu odjeću nose). Majstor Ivan daje torbu s alatima šegrtu Hugu i šalje ga na put u potragu za izgubljenim zlatnim šavom. Nakon izlaska iz sela Dubrova, šegrt Hugo nailazi na veliku gustu šumu kroz koju mora proći kako bi nastavio svoj put prema Zlatnom šavu. Na početku šume susreće seljanku Maru koja mu pomaže naučiti „slušati“ šumu kako bi pronašao pravi put. Nakon što je šegrt Hugo uspio izaći iz guste šume, večer je pala te dolazi do močvare u kojoj susreće vuka koji štiti put od raznih lutalica i lopova. Šegrt Hugo mora uspjeti uvjeriti vuka kako ima dobru namjeru i na taj način steći njegovo povjerenje za mogućnost nastavka putovanja. Nakon prolaska vuka stiže u grad tajni u kojem pronalazi arhivu i tajnu zlatnog šava. 
+<br> U mirnom selu, smještenom među šumama punim tajni, živi mladi šegrt Hugo, marljiv i znatiželjan dječak zaposlen kod majstora Ivana, uglednog postolara. Hugo svakodnevno popravljajući cipele stanovnika, uči važne životne lekcije o strpljenju, predanosti i vrijednosti napornog rada.
+
+Svako jutro Hugo susreće različite stanovnike sela, od simpatične djevojke Zore kojoj često dostavlja cipele, preko seljanke Mare koja ga uvijek moli da joj pomogne pronaći izgubljenog ljubimca, do starog farmera Đure koji ga šalje u obližnju šumu po bobice za svoje čarobne recepte. Kroz ove svakodnevne avanture Hugo polako otkriva ljepotu pomaganja drugima i važnost malih, naizgled običnih djela.
+
+Šegrt Hugo upoznaje majstora Marka, čije su priče prožete magijom i legendama. Majstor Marko Hugi povjerava drevnu legendu o "Zlatnom šavu", čarobnom koncu za kojeg se vjeruje da može ne samo savršeno popraviti svaki odjevni predmet, već i iscijeliti slomljena srca i vratiti radost izgubljenim dušama.
 ### 5.2 Postavke svijeta 
-<br> Svijet Whispering Tales smješten je u idiličnom, bajkovitom okruženju inspiriranom slavenskim narodnim pričama i klasičnim dječjim bajkama. Igra se odvija u malom, ali čarobnom svijetu, bogatom prirodom, starim selima i tajanstvenim lokacijama. Svijet igre se sastoji od četiri lokacije: selo Dubrova, Šume, Močvare i grada tajni. Svaka lokacija vizualno je jedinstvena te pruža drugačija iskustva. 
+<br> Svijet Whispering Tales smješten je u idiličnom, bajkovitom okruženju inspiriranom slavenskim narodnim pričama i klasičnim dječjim bajkama. Igra se odvija u malom, ali čarobnom svijetu, bogatom prirodom i maštovitim pričama. 
 ### 5.3 Likovi 
-<br> **Šegrt Hugo**: Glavni protagonist, mladi krojački šegrt koji kreće na putovanje kako bi popravio ono što je zaboravljeno i otkrio priču o Zlatnom šavu. Hugo je dobrodušan, radoznao i snalažljiv, ali ponekad previše oprezan. Njegova vještina krojenja i popravljanja stvari prenosi se i na njegov način rješavanja problema – on ne ratuje, već popravlja, povezuje i razumije. 
-**Majstor Ivan:** Hugov učitelj krojenja koji mu daje početnu misiju. On je čuvar starih zanata i priča. Strpljiv, mudar i pomalo melankoličan. Njegove riječi imaju težinu, ali ponekad skriva više nego što govori.
+<br> **Šegrt Hugo**: Glavni protagonist, mladi postolarski šegrt. Hugo je dobrodušan, radoznao i snalažljiv, ali ponekad previše oprezan. Njegova vještina krojenja i popravljanja stvari prenosi se i na njegov način rješavanja problema – on ne ratuje, već popravlja, povezuje i razumije. <br>
+**Majstor Ivan:** Hugov učitelj koji mu daje početnu misiju. On je čuvar starih zanata i priča. Strpljiv, mudar i pomalo melankoličan. Njegove riječi imaju težinu, ali ponekad skriva više nego što govori. <br>
+**Majstor Marko:** Majstor koji šegrtu Hugi odaje tajnu "Zlatnog šava" te preko njega popravlja cipele ostalih mještana. <br>
+**Seljanka Mara:** Žena koja svako malo izgubi svojeg ježa te moli šegrta Huga da joj pomogne u potrazi. <br>
+**Farmer Đuro:** Iskusan farmer koji traži pomoć šegrta Huge u prikupljanju raznovrsnih bobica.
 
 ## 6. Vizuali
-### 6.1 Vizualni stil: Opis vizualnog stila igre i umjetnička inspiracija.
-### 6.2 Dizajn likova: Konceptualna umjetnost i opisi glavnih likova.
+### 6.1 Vizualni stil
+Vizualni stil igre Whispering Tales temelji se na kombinaciji voxel grafike i sprite stacking tehnike, pružajući dojam dubine u inače dvodimenzionalnom okruženju. Igra koristi jasno definiranu paletu boja sastavljenu uglavnom od pastelnih i toplih nijansi kako bi se postigla ugodna i nenapadna atmosfera primjerena cozy žanru. Okruženja su jasno čitljiva, s jednostavnim, ali učinkovitim detaljima koji podržavaju preglednost te potiču istraživanje i interakciju igrača sa svijetom igre.
+### 6.2 Dizajn likova: 
+**1. Šegrt Hugo** : Nosi odjeću vedrih boja, uvijek spreman pomoći stanovnicima sela u svakodnevnim poslovima. <br>
+**2. Majstor Ivan:** Nosi odjeću u plavim tonovima simbolizirajući njegovu pouzdanost i mudrost. Njegova smirena narav čini ga omiljenim među stanovnicima sela. <br>
+**3. Majstor Marko:** Odjeven u crvenu košulju i radne hlače, poznat po svojoj radnoj etici i vedrom raspoloženju. Aktivno sudjeluje u životu sela. <br>
+**4. Seljanka Mara:** Nositeljica tradicionalne seoske nošnje s crvenom maramom, odiše toplinom i brigom za zajednicu. <br>
+**5. Farmer Đuro:** Nosi odjeću tamnih zemljanih boja, šešir, štap i sjekiru što sugerira njegovu povezanost s prirodom i tradicijom.
 ### 6.3 Dizajn okružja: Konceptualna umjetnost i opisi okružja igre.
 
 ## 7. Zvuk i glazba
