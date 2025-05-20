@@ -77,41 +77,41 @@ Svako jutro Hugo susreće različite stanovnike sela, od simpatične djevojke Zo
 ## 6. Vizuali
 ### 6.1 Vizualni stil
 Vizualni stil igre Whispering Tales temelji se na kombinaciji voxel grafike i sprite stacking tehnike, pružajući dojam dubine u inače dvodimenzionalnom okruženju. Igra koristi jasno definiranu paletu boja sastavljenu uglavnom od pastelnih i toplih nijansi kako bi se postigla ugodna i nenapadna atmosfera primjerena cozy žanru. Okruženja su jasno čitljiva, s jednostavnim, ali učinkovitim detaljima koji podržavaju preglednost te potiču istraživanje i interakciju igrača sa svijetom igre.
-### 6.2 Dizajn likova: 
+### 6.2 Dizajn likova 
 **1. Šegrt Hugo** : Nosi odjeću vedrih boja, uvijek spreman pomoći stanovnicima sela u svakodnevnim poslovima. <br>
 **2. Majstor Ivan:** Nosi odjeću u plavim tonovima simbolizirajući njegovu pouzdanost i mudrost. Njegova smirena narav čini ga omiljenim među stanovnicima sela. <br>
 **3. Majstor Marko:** Odjeven u crvenu košulju i radne hlače, poznat po svojoj radnoj etici i vedrom raspoloženju. Aktivno sudjeluje u životu sela. <br>
 **4. Seljanka Mara:** Nositeljica tradicionalne seoske nošnje s crvenom maramom, odiše toplinom i brigom za zajednicu. <br>
 **5. Farmer Đuro:** Nosi odjeću tamnih zemljanih boja, šešir, štap i sjekiru što sugerira njegovu povezanost s prirodom i tradicijom.
-### 6.3 Dizajn okružja: 
+### 6.3 Dizajn okružja 
 Vizualni stil igre kombinira elemente voxel art grafike s jasnim, prepoznatljivim oblicima i bojama koje stvaraju osjećaj topline i jednostavnosti. Okolina je obilježena bujnim zelenim livadama, detaljno ilustriranim stablima, te manjim objektima poput radnih stolova, alata i drvenih sanduka koji dodatno ističu karakteristični ruralni šarm sela. Likovi su jasno vidljivi i ističu se u odnosu na okoliš, omogućavajući lako snalaženje i interakciju unutar igre.
 
 ## 7. Zvuk i glazba
-### 7.1 Zvučni efekti: 
+### 7.1 Zvučni efekti 
 | Zvuk                  | Opis namjene                                                  |
 |-----------------------|---------------------------------------------------------------|
 | `bgm.ogg`    | Zvuk pozadinske glazbe tijekom igranja videoigre.     |
 | `level_up_1.mp3`     | Zvuk nakon otkrivanja tajne o "Zlatnom šavu".     |
 | `select_sound_1.mp3` | Zvuk nakon što se pokupi određeni predmet.   |
 | `anvil_hit.mp3` | Kratki zvučni signal prilikom popravke torbe i cipela.        |
-### 7.2 Glazba: 
+### 7.2 Glazba 
 Glazba u igri Whispering Tales osmišljena je da podrži opuštenu, toplu i emocionalno ugodnu atmosferu svojstvenu cozy RPG žanru. Stil glazbe temelji se na akustičnim instrumentima, poput flaute, gitare, klavira i gudačkih instrumenata u laganim, melodičnim aranžmanima.
 ## 8. Tehnički opis
-### 8.1 Stroj igre: 
+### 8.1 Stroj igre 
 Igra je razvijena pomoću Pygame, biblioteke za razvoj 2D igara u programskom jeziku Python.
-### 8.2 Platforme: 
+### 8.2 Platforme 
 Igra je namijenjena za desktop platformu Windows. 
 
 ## 9. Plan razvoja
-### 9.1 Ključne točke: 
+### 9.1 Ključne točke 
 ![Gantov dijagrampng](https://github.com/user-attachments/assets/62ed2e1f-10f0-48da-b0ab-82f7d73dda4a)
-### 9.3 Analiza rizika: 
+### 9.3 Analiza rizika
 ![image](https://github.com/user-attachments/assets/1b6c64ce-36d6-4330-93af-ead2e84679a4)
 
 ## 10. Marketing
-### 10.1 Marketinška strategija: 
+### 10.1 Marketinška strategija 
 Igra će biti promovirana na stranici itch.io (**STAVITI LINK NA STRANICU**) 
 
 ## 11. Dodaci
-### 11.1 Reference: 
+### 11.1 Reference
 Inspiracija za igru došla je od videoigre "Pokemon Fire Red". [Poveznica na pokemon database](https://pokemondb.net/pokedex/game/firered-leafgreen)
