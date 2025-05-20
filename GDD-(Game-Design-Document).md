@@ -2,7 +2,7 @@
 
 ## 1. Osnovne informacije
 * **Naslov igre**: Whispering Tales
-* **Datum**: 02.04.2025
+* **Datum**: 20.05.2025
 * **Inačica**: 1.0
 * **Članovi tima**: Mateo Čuvalo, Roberto Šandro, Niko Ivančić, Nikola Lazar, Marko Mencl, Matej Šanko, Danijel Ciberlin Ivanić
 
@@ -23,19 +23,22 @@
   * [5.2 Postavke svijeta](#52-postavke-svijeta)
   * [5.3 Likovi](#53-likovi)
 - [6. Vizuali](#6-vizuali)
-  * [6.1 Vizualni stil: Opis vizualnog stila igre i umjetnička inspiracija.](#61-vizualni-stil--opis-vizualnog-stila-igre-i-umjetni-ka-inspiracija)
-  * [6.2 Dizajn likova: Konceptualna umjetnost i opisi glavnih likova.](#62-dizajn-likova--konceptualna-umjetnost-i-opisi-glavnih-likova)
-  * [6.3 Dizajn okružja: Konceptualna umjetnost i opisi okružja igre.](#63-dizajn-okru-ja--konceptualna-umjetnost-i-opisi-okru-ja-igre)
+  * [6.1 Vizualni stil](#61-vizualni-stil)
+  * [6.2 Dizajn likova:](#62-dizajn-likova-)
+  * [6.3 Dizajn okružja:](#63-dizajn-okru-ja-)
 - [7. Zvuk i glazba](#7-zvuk-i-glazba)
-  * [7.1 Zvučni efekti: Pregled zvučnih efekata u igri.](#71-zvu-ni-efekti--pregled-zvu-nih-efekata-u-igri)
-  * [7.2 Glazba: Opis stila glazbe i tema.](#72-glazba--opis-stila-glazbe-i-tema)
+  * [7.1 Zvučni efekti:](#71-zvu-ni-efekti-)
+  * [7.2 Glazba:](#72-glazba-)
 - [8. Tehnički opis](#8-tehni-ki-opis)
-  * [8.1 Stroj igre: Stroj igre korišten za razvoj.](#81-stroj-igre--stroj-igre-kori-ten-za-razvoj)
-  * [8.2 Platforme: Platforme na kojima će igra biti objavljena.](#82-platforme--platforme-na-kojima--e-igra-biti-objavljena)
+  * [8.1 Stroj igre:](#81-stroj-igre-)
+  * [8.2 Platforme:](#82-platforme-)
 - [9. Plan razvoja](#9-plan-razvoja)
-  * [9.1 Ključne točke: Ključne točke razvoja i njihovi očekivani datumi dovršetka.](#91-klju-ne-to-ke--klju-ne-to-ke-razvoja-i-njihovi-o-ekivani-datumi-dovr-etka)
-  * [9.2 Pregled proračuna: Gruba procjena budžeta, uključujući softver, hardver i troškove rada.](#92-pregled-prora-una--gruba-procjena-bud-eta--uklju-uju-i-softver--hardver-i-tro-kove-rada)
-  * [9.3 Analiza rizika: Potencijalni rizici i strategije ublažavanja.](#93-analiza-rizika--potencijalni-rizici-i-strategije-ubla-avanja)
+  * [9.1 Ključne točke:](#91-klju-ne-to-ke-)
+  * [9.3 Analiza rizika:](#93-analiza-rizika-)
+- [10. Marketing](#10-marketing)
+  * [10.1 Marketinška strategija:](#101-marketin-ka-strategija-)
+- [11. Dodaci](#11-dodaci)
+  * [11.1 Reference:](#111-reference-)
 
 ## 3. Sažetak
 ### 3.1 Koncept igre 
@@ -80,17 +83,35 @@ Vizualni stil igre Whispering Tales temelji se na kombinaciji voxel grafike i sp
 **3. Majstor Marko:** Odjeven u crvenu košulju i radne hlače, poznat po svojoj radnoj etici i vedrom raspoloženju. Aktivno sudjeluje u životu sela. <br>
 **4. Seljanka Mara:** Nositeljica tradicionalne seoske nošnje s crvenom maramom, odiše toplinom i brigom za zajednicu. <br>
 **5. Farmer Đuro:** Nosi odjeću tamnih zemljanih boja, šešir, štap i sjekiru što sugerira njegovu povezanost s prirodom i tradicijom.
-### 6.3 Dizajn okružja: Konceptualna umjetnost i opisi okružja igre.
+### 6.3 Dizajn okružja: 
+Vizualni stil igre kombinira elemente voxel art grafike s jasnim, prepoznatljivim oblicima i bojama koje stvaraju osjećaj topline i jednostavnosti. Okolina je obilježena bujnim zelenim livadama, detaljno ilustriranim stablima, te manjim objektima poput radnih stolova, alata i drvenih sanduka koji dodatno ističu karakteristični ruralni šarm sela. Likovi su jasno vidljivi i ističu se u odnosu na okoliš, omogućavajući lako snalaženje i interakciju unutar igre.
 
 ## 7. Zvuk i glazba
-### 7.1 Zvučni efekti: Pregled zvučnih efekata u igri.
-### 7.2 Glazba: Opis stila glazbe i tema.
-
+### 7.1 Zvučni efekti: 
+| Zvuk                  | Opis namjene                                                  |
+|-----------------------|---------------------------------------------------------------|
+| `bgm.ogg`    | Zvuk pozadinske glazbe tijekom igranja videoigre.     |
+| `level_up_1.mp3`     | Zvuk nakon otkrivanja tajne o "Zlatnom šavu".     |
+| `select_sound_1.mp3` | Zvuk nakon što se pokupi određeni predmet.   |
+| `anvil_hit.mp3` | Kratki zvučni signal prilikom popravke torbe i cipela.        |
+### 7.2 Glazba: 
+Glazba u igri Whispering Tales osmišljena je da podrži opuštenu, toplu i emocionalno ugodnu atmosferu svojstvenu cozy RPG žanru. Stil glazbe temelji se na akustičnim instrumentima, poput flaute, gitare, klavira i gudačkih instrumenata u laganim, melodičnim aranžmanima.
 ## 8. Tehnički opis
-### 8.1 Stroj igre: Stroj igre korišten za razvoj.
-### 8.2 Platforme: Platforme na kojima će igra biti objavljena.
+### 8.1 Stroj igre: 
+Igra je razvijena pomoću Pygame, biblioteke za razvoj 2D igara u programskom jeziku Python.
+### 8.2 Platforme: 
+Igra je namijenjena za desktop platformu Windows. 
 
 ## 9. Plan razvoja
-### 9.1 Ključne točke: Ključne točke razvoja i njihovi očekivani datumi dovršetka.
-### 9.2 Pregled proračuna: Gruba procjena budžeta, uključujući softver, hardver i troškove rada.
-### 9.3 Analiza rizika: Potencijalni rizici i strategije ublažavanja.
+### 9.1 Ključne točke: 
+![Gantov dijagrampng](https://github.com/user-attachments/assets/62ed2e1f-10f0-48da-b0ab-82f7d73dda4a)
+### 9.3 Analiza rizika: 
+![image](https://github.com/user-attachments/assets/1b6c64ce-36d6-4330-93af-ead2e84679a4)
+
+## 10. Marketing
+### 10.1 Marketinška strategija: 
+Igra će biti promovirana na stranici itch.io (**STAVITI LINK NA STRANICU**) 
+
+## 11. Dodaci
+### 11.1 Reference: 
+Inspiracija za igru došla je od videoigre "Pokemon Fire Red". [Poveznica na pokemon database](https://pokemondb.net/pokedex/game/firered-leafgreen)
