@@ -64,7 +64,7 @@
 
 Svako jutro Hugo susreće različite stanovnike sela, od simpatične djevojke Zore kojoj često dostavlja cipele, preko seljanke Mare koja ga uvijek moli da joj pomogne pronaći izgubljenog ljubimca, do starog farmera Đure koji ga šalje u obližnju šumu po bobice za svoje čarobne recepte. Kroz ove svakodnevne avanture Hugo polako otkriva ljepotu pomaganja drugima i važnost malih, naizgled običnih djela.
 
-Šegrt Hugo upoznaje majstora Marka, čije su priče prožete magijom i legendama. Majstor Marko Ivan povjerava drevnu legendu o "Zlatnom šavu", čarobnom koncu za kojeg se vjeruje da može ne samo savršeno popraviti svaki odjevni predmet, već i iscijeliti slomljena srca i vratiti radost izgubljenim dušama.
+Šegrt Hugo upoznaje majstora Marka, čije su priče prožete magijom i legendama. Majstor Ivan povjerava drevnu legendu o "Zlatnom šavu", čarobnom koncu za kojeg se vjeruje da može ne samo savršeno popraviti svaki odjevni predmet, već i iscijeliti slomljena srca i vratiti radost izgubljenim dušama.
 ### 5.2 Postavke svijeta 
 <br> Svijet Whispering Tales smješten je u idiličnom, bajkovitom okruženju inspiriranom slavenskim narodnim pričama i klasičnim dječjim bajkama. Igra se odvija u malom, ali čarobnom svijetu, bogatom prirodom i maštovitim pričama. 
 ### 5.3 Likovi 
