@@ -114,4 +114,4 @@ Igra će biti promovirana na stranici itch.io [Poveznica na stranicu itch.io](ht
 
 ## 11. Dodaci
 ### 11.1 Reference
-Inspiracija za igru došla je od videoigre "Pokemon Fire Red". [Poveznica na pokemon database](https://pokemondb.net/pokedex/game/firered-leafgreen)
+Inspiracija za igru došla je od videoigara "Pokemon Fire Red" i "Stardew Valley. [Poveznica na pokemon database](https://pokemondb.net/pokedex/game/firered-leafgreen), [Poveznica na Stardew Valley](https://www.stardewvalley.net/)
