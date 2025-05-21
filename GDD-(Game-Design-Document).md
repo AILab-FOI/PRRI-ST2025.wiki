@@ -110,7 +110,7 @@ Igra je namijenjena za desktop platformu Windows.
 
 ## 10. Marketing
 ### 10.1 Marketinška strategija 
-Igra će biti promovirana na stranici itch.io (**STAVITI LINK NA STRANICU**) 
+Igra će biti promovirana na stranici itch.io [Poveznica na stranicu itch.io](https://ailab-foi.itch.io/prri-st2025)
 
 ## 11. Dodaci
 ### 11.1 Reference
